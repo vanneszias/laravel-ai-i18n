@@ -20,6 +20,8 @@ integrations = ["laravel", "phpunit"]
 ambiguous-function-call = { enabled = false }
 literal-named-argument = { enabled = false }
 halstead = { effort-threshold = 7000 }
+# 'password' => 'hashed' in Eloquent casts() is a cast type name, not a literal password.
+no-literal-password = { enabled = false }
 
 [analyzer]
 plugins = []
