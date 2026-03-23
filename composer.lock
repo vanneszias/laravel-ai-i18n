@@ -5408,7 +5408,7 @@
             "dist": {
                 "type": "path",
                 "url": "../laravel-ai-translation",
-                "reference": "658cc2d36b24b10caa15ab34ec8b0f9e45d136b7"
+                "reference": "2a5fe62bf85c08ff901f3ccea9600a2552f8395d"
             },
             "require": {
                 "laravel/framework": "^11.0|^12.0|^13.0",
@@ -5557,11 +5557,11 @@
         },
         {
             "name": "statikbe/laravel-filament-chained-translation-manager",
-            "version": "dev-l13-compatibility",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../laravel-filament-chained-translation-manager",
-                "reference": "dcd5a565c5c2018f04db41f9efbfe5b38872bee7"
+                "reference": "ca08637c4f038bc3f06c2634758c2d507cd1a671"
             },
             "require": {
                 "filament/filament": "^4.0|^5.0",
@@ -5573,13 +5573,16 @@
             "require-dev": {
                 "laravel/pint": "^1.0",
                 "nunomaduro/larastan": "^3.0",
-                "orchestra/testbench": "^10.0|^11.0",
-                "pestphp/pest": "^3.0|^4.4",
-                "pestphp/pest-plugin-laravel": "^3.0|^4.1",
+                "orchestra/testbench": "^10.0",
+                "pestphp/pest": "^3.0",
+                "pestphp/pest-plugin-laravel": "^3.0",
                 "phpstan/extension-installer": "^1.2",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
                 "phpstan/phpstan-phpunit": "^2.0",
-                "phpunit/phpunit": "^11.0|^12.5.12"
+                "phpunit/phpunit": "^11.0"
+            },
+            "suggest": {
+                "statikbe/laravel-ai-translation": "Enables AI translation actions (per-row, bulk, modal, and header) inside the translation manager."
             },
             "type": "library",
             "extra": {

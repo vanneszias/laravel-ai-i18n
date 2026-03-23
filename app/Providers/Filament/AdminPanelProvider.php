@@ -46,7 +46,19 @@ class AdminPanelProvider extends PanelProvider
                 FilamentInfoWidget::class,
             ])
             ->plugins([
-                FilamentChainedTranslationManagerPlugin::make(),
+                FilamentChainedTranslationManagerPlugin::make()
+                    ->locales(['en', 'fr', 'nl'])
+                    ->sourceLocale('en')
+                    ->navigationGroup('Settings')
+                    ->navigationSort(10)
+                    ->widget(enabled: true)
+                    ->aiTranslation(
+                        enabled: true,
+                        rowAction: true,
+                        modalAction: true,
+                        headerAction: true,
+                        bulkAction: true,
+                    ),
             ])
             ->middleware([
                 EncryptCookies::class,
