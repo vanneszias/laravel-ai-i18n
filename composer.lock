@@ -5557,7 +5557,7 @@
         },
         {
             "name": "statikbe/laravel-filament-chained-translation-manager",
-            "version": "dev-main",
+            "version": "dev-feature/intlar213-ai",
             "dist": {
                 "type": "path",
                 "url": "../laravel-filament-chained-translation-manager",

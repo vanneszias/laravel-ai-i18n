@@ -51,14 +51,8 @@ class AdminPanelProvider extends PanelProvider
                     ->sourceLocale('en')
                     ->navigationGroup('Settings')
                     ->navigationSort(10)
-                    ->widget(enabled: true)
-                    ->aiTranslation(
-                        enabled: true,
-                        rowAction: true,
-                        modalAction: true,
-                        headerAction: true,
-                        bulkAction: true,
-                    ),
+                    ->enableWidget()
+                    ->enableAiTranslation(),
             ])
             ->middleware([
                 EncryptCookies::class,
@@ -76,3 +70,4 @@ class AdminPanelProvider extends PanelProvider
             ]);
     }
 }
+
